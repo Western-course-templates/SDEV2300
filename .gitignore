@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local data, logs, and test output the projects create
+*.db
+deploy.log
+test-results.xml
+health.json
+
+# Settings files that can hold secrets. Commit .env.example, never .env.
+.env
+staging.env
+*.env
+!.env.example
+# The Project 1 practice server includes a sample .env file on purpose (it holds no secrets).
+!p01-linux/server/opt/app/.env
+
+# Editors and operating systems
+.vscode/settings.json
+.DS_Store
+Thumbs.db

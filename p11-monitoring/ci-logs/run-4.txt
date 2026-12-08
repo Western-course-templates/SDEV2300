@@ -1,0 +1,47 @@
+2027-04-22T10:14:02.0140000Z ##[group]Runner Image Provisioner
+2027-04-22T10:14:02.8100000Z Hosted Compute Agent
+2027-04-22T10:14:03.4390000Z ##[endgroup]
+2027-04-22T10:14:03.7800000Z ##[group]Operating System
+2027-04-22T10:14:04.6350000Z Ubuntu
+2027-04-22T10:14:04.9430000Z 24.04.3
+2027-04-22T10:14:05.3430000Z LTS
+2027-04-22T10:14:05.4230000Z ##[endgroup]
+2027-04-22T10:14:05.5040000Z ##[group]Runner Image
+2027-04-22T10:14:05.6010000Z Image: ubuntu-24.04
+2027-04-22T10:14:05.8190000Z ##[endgroup]
+2027-04-22T10:14:06.4200000Z ##[group]GITHUB_TOKEN Permissions
+2027-04-22T10:14:07.0760000Z Contents: read
+2027-04-22T10:14:07.3290000Z Metadata: read
+2027-04-22T10:14:07.3490000Z ##[endgroup]
+2027-04-22T10:14:07.9690000Z ##[group]Run actions/checkout@v6
+2027-04-22T10:14:08.3510000Z with:
+2027-04-22T10:14:08.7360000Z   repository: student/SDEV2300
+2027-04-22T10:14:09.3780000Z ##[endgroup]
+2027-04-22T10:14:09.8470000Z Syncing repository: student/SDEV2300
+2027-04-22T10:14:09.9820000Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2027-04-22T10:14:10.5880000Z Switched to a new branch 'main'
+2027-04-22T10:14:11.0880000Z ##[group]Run bash deploy.sh mustang-events:good
+2027-04-22T10:14:11.9450000Z ##[endgroup]
+2027-04-22T10:14:12.5380000Z 2027-04-22T10:14:31Z Deploying mustang-events:good as mustang-staging on port 8080.
+2027-04-22T10:14:12.6810000Z 2027-04-22T10:15:02Z mustang-events:good failed its health check. Its last log lines follow.
+2027-04-22T10:14:13.5730000Z [2027-04-22 10:14:32 +0000] [1] [INFO] Starting gunicorn 27.0.1
+2027-04-22T10:14:13.9730000Z [2027-04-22 10:14:32 +0000] [1] [INFO] Listening at: http://0.0.0.0:8000 (1)
+2027-04-22T10:14:14.1650000Z [2027-04-22 10:14:32 +0000] [7] [INFO] Booting worker with pid: 7
+2027-04-22T10:14:14.8120000Z 2027-04-22 10:14:32,611 INFO mustang_events: Starting Mustang Events 1.2.0 with settings Config(app_env='production', port=8000, database_path='/var/lib/mustang/events.db', log_level='INFO')
+2027-04-22T10:14:14.9740000Z [2027-04-22 10:14:32 +0000] [7] [ERROR] Exception in worker process
+2027-04-22T10:14:15.2970000Z Traceback (most recent call last):
+2027-04-22T10:14:15.5350000Z   File "/app/app.py", line 71, in create_app
+2027-04-22T10:14:16.3770000Z     db.init_db(app.config["DATABASE"])
+2027-04-22T10:14:17.0070000Z   File "/app/db.py", line 25, in init_db
+2027-04-22T10:14:17.2670000Z     with closing(connect(path)) as conn, conn:
+2027-04-22T10:14:18.0140000Z   File "/app/db.py", line 18, in connect
+2027-04-22T10:14:18.2130000Z     conn = sqlite3.connect(path)
+2027-04-22T10:14:18.3800000Z sqlite3.OperationalError: unable to open database file
+2027-04-22T10:14:19.1420000Z [2027-04-22 10:14:32 +0000] [7] [INFO] Worker exiting (pid: 7)
+2027-04-22T10:14:19.7910000Z [2027-04-22 10:14:33 +0000] [1] [ERROR] Shutting down: Master
+2027-04-22T10:14:20.3630000Z [2027-04-22 10:14:33 +0000] [1] [ERROR] Reason: Worker failed to boot.
+2027-04-22T10:14:20.5690000Z 2027-04-22T10:15:02Z There is no previous version to roll back to.
+2027-04-22T10:14:21.2770000Z ##[error]Process completed with exit code 1.
+2027-04-22T10:14:21.6790000Z 
+2027-04-22T10:14:22.1780000Z (staging.env for this run contained: APP_ENV=production, DATABASE_PATH=/var/lib/mustang/events.db,
+2027-04-22T10:14:22.8010000Z  and SECRET_KEY. The image runs as the user appuser, who owns only /data.)

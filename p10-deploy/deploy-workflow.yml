@@ -1,0 +1,64 @@
+# Deploy Project 10 to a staging server and prove that a bad release is rolled back.
+# The staging server is the job's own virtual machine, which GitHub creates for the run
+# and deletes afterward.
+#
+# Copy this file to .github/workflows/p10-deploy.yml at the top of your repository and
+# complete the TODOs. README.md explains each one.
+name: P10 Deploy
+
+on:
+  push:
+    paths:
+      - "p10-deploy/**"
+      - ".github/workflows/p10-deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: p10-staging
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy to staging
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p10-deploy
+    env:
+      ENV_FILE: staging.env
+      SKIP_PULL: "1"
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Build the release and a deliberately broken release
+        run: |
+          docker build -t mustang-events:good .
+          docker build -f broken.Dockerfile -t mustang-events:broken .
+
+      - name: Write the staging settings from the repository secret
+        env:
+          SECRET_KEY: ${{ secrets.APP_SECRET_KEY }}
+        run: |
+          if [ -z "$SECRET_KEY" ]; then
+            echo "::error::Add a repository secret named APP_SECRET_KEY first (see README.md)."
+            exit 1
+          fi
+          printf 'APP_ENV=production\nSECRET_KEY=%s\n' "$SECRET_KEY" > "$ENV_FILE"
+
+      # TODO 1: deploy mustang-events:good with deploy.sh, then check /health on port 8080.
+
+      # TODO 2: deploy mustang-events:broken. This step must FAIL the workflow if deploy.sh
+      #   reports success (exit 0), and pass if deploy.sh rolls back (exit 1).
+
+      # TODO 3: check /health again, to prove the good release is still serving.
+
+      - name: Save the deploy log
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: deploy-log
+          path: p10-deploy/deploy.log

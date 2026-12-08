@@ -1,0 +1,60 @@
+2027-04-23T16:30:40.0850000Z ##[group]Runner Image Provisioner
+2027-04-23T16:30:40.5210000Z Hosted Compute Agent
+2027-04-23T16:30:40.5740000Z ##[endgroup]
+2027-04-23T16:30:40.6850000Z ##[group]Operating System
+2027-04-23T16:30:40.8010000Z Ubuntu
+2027-04-23T16:30:40.8450000Z 24.04.3
+2027-04-23T16:30:41.3740000Z LTS
+2027-04-23T16:30:41.6400000Z ##[endgroup]
+2027-04-23T16:30:41.8890000Z ##[group]Runner Image
+2027-04-23T16:30:42.6510000Z Image: ubuntu-24.04
+2027-04-23T16:30:43.3770000Z ##[endgroup]
+2027-04-23T16:30:43.7830000Z ##[group]GITHUB_TOKEN Permissions
+2027-04-23T16:30:44.0510000Z Contents: read
+2027-04-23T16:30:44.4860000Z Metadata: read
+2027-04-23T16:30:45.3340000Z ##[endgroup]
+2027-04-23T16:30:45.9490000Z ##[group]Run actions/checkout@v6
+2027-04-23T16:30:46.4560000Z with:
+2027-04-23T16:30:46.7610000Z   repository: student/SDEV2300
+2027-04-23T16:30:47.2980000Z ##[endgroup]
+2027-04-23T16:30:47.4820000Z Syncing repository: student/SDEV2300
+2027-04-23T16:30:48.2240000Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2027-04-23T16:30:48.2990000Z Switched to a new branch 'main'
+2027-04-23T16:30:48.4330000Z ##[group]Run {
+2027-04-23T16:30:48.6710000Z {
+2027-04-23T16:30:49.1660000Z   echo "APP_ENV=production"
+2027-04-23T16:30:49.7430000Z   echo "SECRET_KEY=$SECRET_KEY"
+2027-04-23T16:30:50.4170000Z } > .env
+2027-04-23T16:30:51.2940000Z shell: /usr/bin/bash -e {0}
+2027-04-23T16:30:51.9290000Z env:
+2027-04-23T16:30:52.5630000Z   SECRET_KEY: 
+2027-04-23T16:30:52.6430000Z ##[endgroup]
+2027-04-23T16:30:52.9340000Z ##[group]Run docker compose up -d --build --wait
+2027-04-23T16:30:53.1560000Z ##[endgroup]
+2027-04-23T16:30:53.3690000Z #12 naming to docker.io/library/mustang-events:local done
+2027-04-23T16:30:54.1400000Z #12 DONE 0.4s
+2027-04-23T16:30:54.1610000Z  Network p11-monitoring_default  Creating
+2027-04-23T16:30:54.2360000Z  Network p11-monitoring_default  Created
+2027-04-23T16:30:54.5160000Z  Volume "p11-monitoring_events-data"  Creating
+2027-04-23T16:30:54.9420000Z  Volume "p11-monitoring_events-data"  Created
+2027-04-23T16:30:55.4030000Z  Container p11-monitoring-web-1  Creating
+2027-04-23T16:30:55.6630000Z  Container p11-monitoring-web-1  Created
+2027-04-23T16:30:55.7290000Z  Container p11-monitoring-web-1  Starting
+2027-04-23T16:30:55.7810000Z  Container p11-monitoring-web-1  Started
+2027-04-23T16:30:55.9660000Z  Container p11-monitoring-web-1  Waiting
+2027-04-23T16:30:56.2590000Z container p11-monitoring-web-1 exited (3)
+2027-04-23T16:30:56.6410000Z ##[error]Process completed with exit code 1.
+2027-04-23T16:30:57.1890000Z ##[group]Run docker compose logs
+2027-04-23T16:30:57.7790000Z ##[endgroup]
+2027-04-23T16:30:57.9180000Z web-1  | [2027-04-23 16:31:14 +0000] [1] [INFO] Starting gunicorn 27.0.1
+2027-04-23T16:30:58.0170000Z web-1  | [2027-04-23 16:31:14 +0000] [7] [ERROR] Exception in worker process
+2027-04-23T16:30:58.3920000Z web-1  | Traceback (most recent call last):
+2027-04-23T16:30:58.5380000Z web-1  |   File "/app/app.py", line 61, in create_app
+2027-04-23T16:30:59.0040000Z web-1  |     cfg = load_config(os.environ if env is None else env)
+2027-04-23T16:30:59.3470000Z web-1  |   File "/app/config.py", line 52, in load_config
+2027-04-23T16:31:00.0240000Z web-1  |     raise ConfigError(
+2027-04-23T16:31:00.7790000Z web-1  | config.ConfigError: SECRET_KEY must be set to at least 16 characters in production.
+2027-04-23T16:31:01.4910000Z web-1  | [2027-04-23 16:31:15 +0000] [1] [ERROR] Reason: Worker failed to boot.
+2027-04-23T16:31:02.0300000Z 
+2027-04-23T16:31:02.6330000Z (Workflow file excerpt for the failing step:   SECRET_KEY: ${{ secrets.APP_SECRET }}
+2027-04-23T16:31:02.7810000Z  Repository settings, Secrets and variables, Actions, lists one secret: APP_SECRET_KEY.)

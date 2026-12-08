@@ -1,0 +1,53 @@
+# Test the Project 11 alert script, then use it as a gate: a healthy log must pass and the
+# incident log must raise alerts.
+#
+# Copy this file to .github/workflows/p11-monitor.yml at the top of your repository.
+name: P11 Monitor
+
+on:
+  push:
+    paths:
+      - "p11-monitoring/**"
+      - ".github/workflows/p11-monitor.yml"
+  pull_request:
+    paths:
+      - "p11-monitoring/**"
+      - ".github/workflows/p11-monitor.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    name: Test and run the log alerts
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p11-monitoring
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install the test tools
+        run: python -m pip install pytest==9.2.0 ruff==0.17.6
+
+      - name: Lint and test
+        run: |
+          ruff check .
+          ruff format --check .
+          python -m pytest -v
+
+      - name: The healthy log passes the check
+        run: python log_alert.py logs/healthy.jsonl
+
+      - name: The incident log raises alerts
+        run: |
+          if python log_alert.py logs/incident.jsonl; then
+            echo "::error::log_alert.py did not raise an alert for the incident log."
+            exit 1
+          fi

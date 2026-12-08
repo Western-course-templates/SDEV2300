@@ -1,0 +1,233 @@
+2027-01-14 00:11:31,598 WARNING mustang_events: Slow request to /api/events (1472 ms)
+2027-01-14 00:22:57,011 INFO mustang_events: Added event 24
+2027-01-14 00:31:02,097 INFO mustang_events: Added event 36
+2027-01-14 00:39:50,229 INFO mustang_events: Added event 253
+2027-01-14 01:10:54,873 INFO mustang_events: Added event 260
+2027-01-14 01:27:48,101 INFO mustang_events: Added event 137
+2027-01-14 02:23:49,987 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 03:47:53,850 WARNING mustang_events: Slow request to /api/events (2403 ms)
+2027-01-14 04:30:21,025 ERROR mustang_events: database is locked
+2027-01-14 04:52:51,590 INFO mustang_events: Added event 221
+2027-01-14 04:57:22,095 INFO mustang_events: Added event 217
+2027-01-14 05:25:56,847 INFO mustang_events: Added event 147
+2027-01-14 05:30:27,239 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 06:03:50,863 INFO mustang_events: Added event 280
+2027-01-14 06:35:03,064 INFO mustang_events: Added event 144
+2027-01-14 06:40:50,704 INFO mustang_events: Added event 153
+2027-01-14 07:11:25,012 WARNING mustang_events: Slow request to /api/events (1978 ms)
+2027-01-14 07:17:36,504 WARNING mustang_events: Slow request to /api/events/2 (2988 ms)
+2027-01-14 07:20:23,231 WARNING mustang_events: Slow request to /api/events/1 (2880 ms)
+2027-01-14 07:24:26,576 INFO mustang_events: Added event 266
+2027-01-14 07:25:47,273 WARNING mustang_events: Slow request to / (2473 ms)
+2027-01-14 07:32:44,604 WARNING mustang_events: Slow request to /api/events (1897 ms)
+2027-01-14 07:33:16,718 INFO mustang_events: Added event 242
+2027-01-14 07:40:19,680 WARNING mustang_events: Slow request to /api/events (2412 ms)
+2027-01-14 08:01:06,690 INFO mustang_events: Added event 250
+2027-01-14 08:01:39,237 INFO mustang_events: Added event 258
+2027-01-14 08:07:11,571 WARNING mustang_events: Slow request to /health (1157 ms)
+2027-01-14 08:17:36,659 INFO mustang_events: Added event 166
+2027-01-14 08:20:01,765 WARNING mustang_events: Slow request to /api/event (1406 ms)
+2027-01-14 08:20:41,805 ERROR mustang_events: database is locked
+2027-01-14 08:21:07,755 WARNING mustang_events: Slow request to / (2972 ms)
+2027-01-14 08:34:08,972 INFO mustang_events: Added event 212
+2027-01-14 08:48:46,729 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 08:49:50,524 INFO mustang_events: Added event 138
+2027-01-14 08:50:22,240 INFO mustang_events: Added event 112
+2027-01-14 08:54:44,363 INFO mustang_events: Added event 232
+2027-01-14 08:55:45,370 INFO mustang_events: Added event 251
+2027-01-14 09:01:35,692 WARNING mustang_events: Slow request to /health (1872 ms)
+2027-01-14 09:06:40,641 INFO mustang_events: Added event 293
+2027-01-14 09:08:11,815 INFO mustang_events: Added event 11
+2027-01-14 09:10:27,472 WARNING mustang_events: Slow request to /health (1935 ms)
+2027-01-14 09:12:21,588 INFO mustang_events: Added event 252
+2027-01-14 09:13:11,251 INFO mustang_events: Added event 295
+2027-01-14 09:20:47,431 WARNING mustang_events: Slow request to /api/events (1254 ms)
+2027-01-14 09:22:56,897 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 09:27:47,801 INFO mustang_events: Added event 91
+2027-01-14 09:29:31,932 INFO mustang_events: Added event 238
+2027-01-14 09:31:41,265 WARNING mustang_events: Slow request to /wp-login.php (1504 ms)
+2027-01-14 09:35:44,506 WARNING mustang_events: Slow request to /static/style.css (1451 ms)
+2027-01-14 09:36:51,955 INFO mustang_events: Added event 278
+2027-01-14 09:43:30,344 INFO mustang_events: Added event 190
+2027-01-14 09:48:12,424 WARNING mustang_events: Slow request to / (2015 ms)
+2027-01-14 09:52:45,597 INFO mustang_events: Added event 218
+2027-01-14 09:56:07,558 INFO mustang_events: Added event 197
+2027-01-14 09:57:15,402 INFO mustang_events: Added event 212
+2027-01-14 09:57:43,612 WARNING mustang_events: Slow request to / (2779 ms)
+2027-01-14 10:05:04,352 WARNING mustang_events: Slow request to /health (1187 ms)
+2027-01-14 10:08:13,144 WARNING mustang_events: Slow request to /static/style.css (1794 ms)
+2027-01-14 10:12:33,335 ERROR mustang_events: database is locked
+2027-01-14 10:14:59,546 INFO mustang_events: Added event 217
+2027-01-14 10:23:42,173 INFO mustang_events: Added event 111
+2027-01-14 10:28:53,864 INFO mustang_events: Added event 34
+2027-01-14 10:30:54,499 INFO mustang_events: Added event 286
+2027-01-14 10:39:45,601 INFO mustang_events: Added event 296
+2027-01-14 10:47:49,906 WARNING mustang_events: Slow request to /api/events/1 (1047 ms)
+2027-01-14 10:51:46,851 INFO mustang_events: Added event 172
+2027-01-14 10:51:50,035 INFO mustang_events: Added event 199
+2027-01-14 10:53:14,092 WARNING mustang_events: Slow request to /wp-login.php (998 ms)
+2027-01-14 10:59:04,149 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 11:02:43,499 ERROR mustang_events: database is locked
+2027-01-14 11:06:26,408 WARNING mustang_events: Slow request to /api/event (2799 ms)
+2027-01-14 11:08:02,058 WARNING mustang_events: Slow request to / (2824 ms)
+2027-01-14 11:08:02,039 INFO mustang_events: Added event 176
+2027-01-14 11:10:26,148 WARNING mustang_events: Slow request to /api/events/7 (1742 ms)
+2027-01-14 11:15:00,326 WARNING mustang_events: Slow request to /api/events/2 (2254 ms)
+2027-01-14 11:16:39,025 INFO mustang_events: Added event 122
+2027-01-14 11:18:11,581 WARNING mustang_events: Slow request to /static/style.css (2985 ms)
+2027-01-14 11:23:16,078 INFO mustang_events: Added event 30
+2027-01-14 11:25:37,155 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 11:27:32,850 INFO mustang_events: Added event 56
+2027-01-14 11:36:24,057 WARNING mustang_events: Slow request to /api/events (2841 ms)
+2027-01-14 11:38:34,044 WARNING mustang_events: Slow request to /api/event (2222 ms)
+2027-01-14 11:44:30,841 INFO mustang_events: Added event 2
+2027-01-14 11:49:25,149 INFO mustang_events: Added event 75
+2027-01-14 11:52:08,607 INFO mustang_events: Added event 117
+2027-01-14 11:55:11,757 INFO mustang_events: Added event 285
+2027-01-14 11:55:41,376 INFO mustang_events: Added event 73
+2027-01-14 11:56:08,074 WARNING mustang_events: Slow request to / (2587 ms)
+2027-01-14 11:59:04,971 WARNING mustang_events: Slow request to /api/events (2386 ms)
+2027-01-14 12:03:08,592 INFO mustang_events: Added event 260
+2027-01-14 12:16:46,156 INFO mustang_events: Added event 87
+2027-01-14 12:20:50,479 WARNING mustang_events: Slow request to /.env (1690 ms)
+2027-01-14 12:29:32,379 INFO mustang_events: Added event 186
+2027-01-14 12:30:08,539 INFO mustang_events: Added event 200
+2027-01-14 12:34:21,996 INFO mustang_events: Added event 129
+2027-01-14 12:36:18,053 WARNING mustang_events: Slow request to /api/events (2077 ms)
+2027-01-14 12:38:47,104 WARNING mustang_events: Slow request to / (1771 ms)
+2027-01-14 12:47:06,314 INFO mustang_events: Added event 202
+2027-01-14 12:51:48,117 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 12:53:38,335 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 12:54:26,724 WARNING mustang_events: Slow request to /.env (1803 ms)
+2027-01-14 12:59:37,516 WARNING mustang_events: Slow request to / (1158 ms)
+2027-01-14 13:01:00,279 INFO mustang_events: Added event 216
+2027-01-14 13:01:06,698 WARNING mustang_events: Slow request to /static/style.css (2074 ms)
+2027-01-14 13:13:47,713 INFO mustang_events: Added event 105
+2027-01-14 13:15:48,564 WARNING mustang_events: Slow request to /static/style.css (1979 ms)
+2027-01-14 13:21:01,293 WARNING mustang_events: Slow request to /health (2478 ms)
+2027-01-14 13:27:57,824 INFO mustang_events: Added event 62
+2027-01-14 13:31:06,316 INFO mustang_events: Added event 193
+2027-01-14 13:32:27,745 INFO mustang_events: Added event 162
+2027-01-14 13:32:29,902 WARNING mustang_events: Slow request to /login (822 ms)
+2027-01-14 13:36:18,620 ERROR mustang_events: database is locked
+2027-01-14 13:41:01,871 WARNING mustang_events: Slow request to /api/events (1907 ms)
+2027-01-14 13:41:19,934 INFO mustang_events: Added event 146
+2027-01-14 13:45:01,198 WARNING mustang_events: Slow request to /health (1212 ms)
+2027-01-14 13:51:27,448 INFO mustang_events: Added event 28
+2027-01-14 13:53:09,271 WARNING mustang_events: Slow request to /health (1031 ms)
+2027-01-14 13:59:39,535 INFO mustang_events: Added event 256
+2027-01-14 13:59:47,266 WARNING mustang_events: Slow request to /api/events (1855 ms)
+2027-01-14 14:01:46,191 WARNING mustang_events: Slow request to /login (2547 ms)
+2027-01-14 14:03:13,848 ERROR mustang_events: database is locked
+2027-01-14 14:06:21,077 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 14:06:45,382 ERROR mustang_events: database is locked
+2027-01-14 14:07:22,438 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 14:08:15,848 ERROR mustang_events: database is locked
+2027-01-14 14:08:30,140 WARNING mustang_events: Slow request to /api/events/2 (1130 ms)
+2027-01-14 14:09:45,306 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 14:10:27,655 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 14:10:27,221 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 14:15:13,571 ERROR mustang_events: database is locked
+2027-01-14 14:15:33,817 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 14:16:27,616 ERROR mustang_events: database is locked
+2027-01-14 14:18:55,099 ERROR mustang_events: database is locked
+2027-01-14 14:19:16,829 INFO mustang_events: Added event 47
+2027-01-14 14:20:05,477 WARNING mustang_events: Slow request to /login (938 ms)
+2027-01-14 14:24:18,728 INFO mustang_events: Added event 215
+2027-01-14 14:25:26,747 ERROR mustang_events: database is locked
+2027-01-14 14:27:33,385 WARNING mustang_events: Slow request to /health (2683 ms)
+2027-01-14 14:27:45,577 WARNING mustang_events: Slow request to /static/style.css (2631 ms)
+2027-01-14 14:29:23,911 ERROR mustang_events: database is locked
+2027-01-14 14:31:51,746 ERROR mustang_events: database is locked
+2027-01-14 14:32:35,674 WARNING mustang_events: Slow request to /health (2162 ms)
+2027-01-14 14:33:29,830 ERROR mustang_events: database is locked
+2027-01-14 14:35:10,486 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 14:36:53,135 ERROR mustang_events: database is locked
+2027-01-14 14:38:17,471 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 14:39:00,797 ERROR mustang_events: database is locked
+2027-01-14 14:39:34,884 WARNING mustang_events: Slow request to /api/events (2440 ms)
+2027-01-14 14:42:11,977 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 14:42:47,431 INFO mustang_events: Added event 114
+2027-01-14 14:44:13,804 ERROR mustang_events: database is locked
+2027-01-14 14:45:35,632 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 14:46:29,482 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 14:49:46,746 ERROR mustang_events: database is locked
+2027-01-14 14:50:58,253 ERROR mustang_events: database is locked
+2027-01-14 14:51:11,953 ERROR mustang_events: database is locked
+2027-01-14 14:56:15,488 ERROR mustang_events: database is locked
+2027-01-14 14:56:52,608 ERROR mustang_events: database is locked
+2027-01-14 14:57:34,482 ERROR mustang_events: database is locked
+2027-01-14 14:58:51,433 WARNING mustang_events: Slow request to /health (840 ms)
+2027-01-14 15:01:07,580 INFO mustang_events: Added event 177
+2027-01-14 15:01:41,782 INFO mustang_events: Added event 57
+2027-01-14 15:05:17,776 WARNING mustang_events: Slow request to /static/style.css (940 ms)
+2027-01-14 15:22:48,044 INFO mustang_events: Added event 21
+2027-01-14 15:23:43,320 INFO mustang_events: Added event 59
+2027-01-14 15:25:36,579 INFO mustang_events: Added event 254
+2027-01-14 15:26:14,386 INFO mustang_events: Added event 52
+2027-01-14 15:29:08,283 WARNING mustang_events: Slow request to /static/style.css (1266 ms)
+2027-01-14 15:34:21,501 WARNING mustang_events: Slow request to /wp-login.php (2332 ms)
+2027-01-14 15:36:25,714 INFO mustang_events: Added event 80
+2027-01-14 15:39:10,845 INFO mustang_events: Added event 167
+2027-01-14 15:39:36,422 WARNING mustang_events: Slow request to /api/events/2 (2852 ms)
+2027-01-14 15:42:58,537 ERROR mustang_events: database is locked
+2027-01-14 15:46:59,545 INFO mustang_events: Added event 93
+2027-01-14 15:49:54,067 WARNING mustang_events: Slow request to /api/events/1 (2771 ms)
+2027-01-14 15:50:49,856 INFO mustang_events: Added event 229
+2027-01-14 15:52:25,260 ERROR mustang_events: database is locked
+2027-01-14 15:53:06,674 INFO mustang_events: Added event 124
+2027-01-14 15:57:48,728 WARNING mustang_events: Slow request to /health (2554 ms)
+2027-01-14 15:57:49,403 INFO mustang_events: Added event 156
+2027-01-14 15:58:44,441 WARNING mustang_events: Slow request to /api/events/1 (2715 ms)
+2027-01-14 16:00:05,597 INFO mustang_events: Added event 189
+2027-01-14 16:05:00,932 INFO mustang_events: Added event 9
+2027-01-14 16:05:07,948 INFO mustang_events: Added event 39
+2027-01-14 16:16:07,623 WARNING mustang_events: Slow request to / (1853 ms)
+2027-01-14 16:16:27,321 INFO mustang_events: Added event 78
+2027-01-14 16:24:46,220 WARNING mustang_events: Slow request to /static/style.css (1108 ms)
+2027-01-14 16:25:50,334 INFO mustang_events: Added event 3
+2027-01-14 16:26:19,564 WARNING mustang_events: Slow request to /api/events (1495 ms)
+2027-01-14 16:27:32,021 WARNING mustang_events: Slow request to /login (2120 ms)
+2027-01-14 16:29:13,320 INFO mustang_events: Added event 193
+2027-01-14 16:29:41,552 WARNING mustang_events: Slow request to / (1585 ms)
+2027-01-14 16:47:00,543 INFO mustang_events: Added event 162
+2027-01-14 16:47:29,327 INFO mustang_events: Added event 60
+2027-01-14 17:03:20,644 INFO mustang_events: Added event 168
+2027-01-14 17:10:44,285 INFO mustang_events: Added event 198
+2027-01-14 17:13:16,926 ERROR mustang_events: database is locked
+2027-01-14 17:15:10,574 WARNING mustang_events: Slow request to /static/style.css (2207 ms)
+2027-01-14 17:19:23,107 WARNING mustang_events: Slow request to /static/style.css (1122 ms)
+2027-01-14 17:24:09,238 INFO mustang_events: Added event 94
+2027-01-14 17:37:43,921 WARNING mustang_events: Slow request to /health (1027 ms)
+2027-01-14 17:37:46,271 INFO mustang_events: Added event 222
+2027-01-14 17:38:33,726 INFO mustang_events: Added event 150
+2027-01-14 17:39:58,560 WARNING mustang_events: Slow request to /wp-login.php (830 ms)
+2027-01-14 17:45:54,682 WARNING mustang_events: Slow request to /api/events/2 (2759 ms)
+2027-01-14 17:49:42,790 INFO mustang_events: Added event 14
+2027-01-14 17:53:56,837 INFO mustang_events: Added event 22
+2027-01-14 17:55:57,601 WARNING mustang_events: Slow request to /health (2885 ms)
+2027-01-14 17:56:03,022 INFO mustang_events: Added event 119
+2027-01-14 17:56:38,429 INFO mustang_events: Added event 159
+2027-01-14 17:59:31,761 INFO mustang_events: Added event 256
+2027-01-14 18:02:14,563 WARNING mustang_events: Slow request to / (2641 ms)
+2027-01-14 18:10:05,631 INFO mustang_events: Added event 136
+2027-01-14 18:12:59,685 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 18:20:49,313 WARNING mustang_events: Slow request to /static/style.css (2281 ms)
+2027-01-14 18:38:01,879 INFO mustang_events: Added event 169
+2027-01-14 18:53:09,437 WARNING mustang_events: Slow request to /health (2602 ms)
+2027-01-14 19:03:49,815 WARNING mustang_events: Slow request to /health (2962 ms)
+2027-01-14 19:11:34,593 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 19:32:06,124 WARNING mustang_events: Slow request to /api/events/1 (1787 ms)
+2027-01-14 19:36:27,485 WARNING mustang_events: Slow request to / (2919 ms)
+2027-01-14 19:39:55,454 INFO mustang_events: Added event 296
+2027-01-14 19:46:21,759 WARNING mustang_events: Slow request to /api/events/1 (2067 ms)
+2027-01-14 20:25:00,575 INFO mustang_events: Added event 11
+2027-01-14 20:38:54,093 INFO mustang_events: Added event 11
+2027-01-14 20:56:57,318 ERROR mustang_events: timeout talking to cache.internal
+2027-01-14 21:04:56,620 WARNING mustang_events: Slow request to / (1166 ms)
+2027-01-14 21:05:33,615 ERROR mustang_events: unhandled exception in /api/events
+2027-01-14 21:08:29,152 INFO mustang_events: Added event 89
+2027-01-14 21:24:11,619 WARNING mustang_events: Slow request to /wp-login.php (2208 ms)
+2027-01-14 21:46:37,119 INFO mustang_events: Added event 94
+2027-01-14 22:06:50,052 WARNING mustang_events: Slow request to /health (1001 ms)
+2027-01-14 22:54:00,954 INFO mustang_events: Added event 16

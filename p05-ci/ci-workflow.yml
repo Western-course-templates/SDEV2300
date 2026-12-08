@@ -1,0 +1,48 @@
+# Continuous integration for Project 5: lint and test on every push and pull request.
+#
+# Copy this file to .github/workflows/p05-ci.yml at the top of your repository,
+# then replace every TODO. README.md explains each one.
+name: P05 CI
+
+on:
+  push:
+    paths:
+      - "p05-ci/**"
+      - ".github/workflows/p05-ci.yml"
+  # TODO 1: also run on pull requests, with the same paths filter.
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Lint and test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12"]  # TODO 2: test on Python 3.11, 3.12, and 3.13
+    defaults:
+      run:
+        working-directory: p05-ci
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+          # TODO 3: cache pip downloads, keyed on p05-ci/requirements-dev.txt
+
+      - name: Install dependencies
+        run: echo "TODO 4 - install everything in requirements-dev.txt"
+
+      - name: Lint with Ruff
+        run: echo "TODO 5 - run ruff check and ruff format --check"
+
+      - name: Run the tests
+        run: echo "TODO 6 - run pytest in verbose mode and save JUnit results to test-results.xml"
+
+      # TODO 7: add a step that always uploads test-results.xml as an artifact named
+      #         test-results-python-<version>, even when an earlier step fails.

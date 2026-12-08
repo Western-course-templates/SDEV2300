@@ -1,0 +1,52 @@
+2027-04-20T09:41:03.3390000Z ##[group]Runner Image Provisioner
+2027-04-20T09:41:03.7950000Z Hosted Compute Agent
+2027-04-20T09:41:04.4050000Z ##[endgroup]
+2027-04-20T09:41:05.2720000Z ##[group]Operating System
+2027-04-20T09:41:05.4770000Z Ubuntu
+2027-04-20T09:41:06.0130000Z 24.04.3
+2027-04-20T09:41:06.2570000Z LTS
+2027-04-20T09:41:06.9170000Z ##[endgroup]
+2027-04-20T09:41:07.2230000Z ##[group]Runner Image
+2027-04-20T09:41:07.7390000Z Image: ubuntu-24.04
+2027-04-20T09:41:07.7480000Z ##[endgroup]
+2027-04-20T09:41:08.4310000Z ##[group]GITHUB_TOKEN Permissions
+2027-04-20T09:41:08.5230000Z Contents: read
+2027-04-20T09:41:08.9960000Z Metadata: read
+2027-04-20T09:41:09.6710000Z ##[endgroup]
+2027-04-20T09:41:09.9600000Z ##[group]Run actions/setup-python@v6
+2027-04-20T09:41:10.3810000Z with:
+2027-04-20T09:41:10.9500000Z   python-version: 3.10
+2027-04-20T09:41:11.8150000Z ##[endgroup]
+2027-04-20T09:41:11.9050000Z Successfully set up CPython (3.10.18)
+2027-04-20T09:41:12.6340000Z ##[group]Run python -m pip install -r requirements-dev.txt
+2027-04-20T09:41:12.8990000Z ##[endgroup]
+2027-04-20T09:41:13.2260000Z Successfully installed Werkzeug-3.1.3 blinker-1.9.0 click-8.2.1 flask-3.1.3 gunicorn-27.0.1 iniconfig-2.1.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.2 packaging-25.0 pluggy-1.6.0 pygments-2.19.2 pytest-9.2.0 ruff-0.17.6
+2027-04-20T09:41:14.0070000Z ##[group]Run ruff check .
+2027-04-20T09:41:14.2470000Z ##[endgroup]
+2027-04-20T09:41:14.7770000Z All checks passed!
+2027-04-20T09:41:15.0770000Z ##[group]Run python -m pytest -v
+2027-04-20T09:41:15.1120000Z ##[endgroup]
+2027-04-20T09:41:15.1880000Z ============================= test session starts ==============================
+2027-04-20T09:41:15.7690000Z platform linux -- Python 3.10.18, pytest-9.2.0, pluggy-1.6.0 -- /opt/hostedtoolcache/Python/3.10.18/x64/bin/python
+2027-04-20T09:41:16.5580000Z rootdir: /home/runner/work/SDEV2300/SDEV2300/p11-monitoring
+2027-04-20T09:41:16.6730000Z collecting ... collected 0 items / 1 error
+2027-04-20T09:41:17.0880000Z 
+2027-04-20T09:41:17.2030000Z ==================================== ERRORS ====================================
+2027-04-20T09:41:18.0740000Z ________________________ ERROR collecting test_app.py _________________________
+2027-04-20T09:41:18.3760000Z ImportError while importing test module '/home/runner/work/SDEV2300/SDEV2300/p11-monitoring/test_app.py'.
+2027-04-20T09:41:18.7760000Z Hint: make sure your test modules/packages have valid Python names.
+2027-04-20T09:41:18.8490000Z Traceback:
+2027-04-20T09:41:18.8710000Z test_app.py:5: in <module>
+2027-04-20T09:41:19.7430000Z     from app import create_app
+2027-04-20T09:41:20.4490000Z app.py:9: in <module>
+2027-04-20T09:41:20.4540000Z     from settings import load_settings
+2027-04-20T09:41:20.6770000Z settings.py:3: in <module>
+2027-04-20T09:41:20.8960000Z     import tomllib
+2027-04-20T09:41:20.9540000Z E   ModuleNotFoundError: No module named 'tomllib'
+2027-04-20T09:41:21.4400000Z =========================== short test summary info ============================
+2027-04-20T09:41:21.8290000Z ERROR test_app.py
+2027-04-20T09:41:22.5590000Z !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+2027-04-20T09:41:22.9700000Z =============================== 1 error in 0.21s ===============================
+2027-04-20T09:41:23.4040000Z ##[error]Process completed with exit code 2.
+2027-04-20T09:41:23.4830000Z 
+2027-04-20T09:41:24.0670000Z (The jobs for Python 3.11, 3.12, and 3.13 in the same run passed.)
