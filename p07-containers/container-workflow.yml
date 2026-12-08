@@ -1,0 +1,61 @@
+# Build the Project 7 image, run it, and smoke test it on every push and pull request.
+#
+# Copy this file to .github/workflows/p07-container.yml at the top of your repository.
+# It is complete: your job is to make the Dockerfile and smoke_test.sh pass it.
+name: P07 Container
+
+on:
+  push:
+    paths:
+      - "p07-containers/**"
+      - ".github/workflows/p07-container.yml"
+  pull_request:
+    paths:
+      - "p07-containers/**"
+      - ".github/workflows/p07-container.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    name: Build, run, and smoke test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p07-containers
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      - name: Lint the Dockerfile with hadolint
+        run: docker run --rm -i hadolint/hadolint < Dockerfile
+
+      - name: Build the image
+        run: docker build -t mustang-events:${{ github.sha }} .
+
+      - name: Start a container
+        run: docker run -d --name mustang -p 8000:8000 mustang-events:${{ github.sha }}
+
+      - name: Wait until the container is healthy
+        run: |
+          for attempt in $(seq 1 30); do
+            status="$(docker inspect --format '{{.State.Health.Status}}' mustang)"
+            echo "Attempt $attempt: $status"
+            if [ "$status" = "healthy" ]; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "The container never became healthy." >&2
+          exit 1
+
+      - name: Run the smoke tests
+        run: bash smoke_test.sh http://localhost:8000
+
+      - name: Show the container logs
+        if: always()
+        run: docker logs mustang
+
+      - name: Show the image size
+        run: docker image ls mustang-events

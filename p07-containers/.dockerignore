@@ -1,0 +1,4 @@
+# Files and folders that should NOT be copied into the image.
+.venv/
+__pycache__/
+# TODO: add test files, local databases (*.db), caches, .git, and the Dockerfile itself

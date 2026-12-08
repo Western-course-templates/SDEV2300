@@ -1,0 +1,14 @@
+# Run Mustang Events with Docker Compose: docker compose up -d --build --wait
+#
+# Complete each TODO. README.md explains what each setting does.
+services:
+  web:
+    build: .
+    image: mustang-events:local
+    # TODO 1: publish container port 8000 on port 8000 of the host
+    # TODO 2: load settings from the .env file
+    # TODO 3: set DATABASE_PATH to /data/events.db
+    # TODO 4: mount a named volume called events-data at /data, so the database survives restarts
+    # TODO 5: restart the container automatically unless it was stopped on purpose
+
+# TODO 6: declare the events-data volume

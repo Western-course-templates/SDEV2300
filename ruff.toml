@@ -1,0 +1,9 @@
+# Code-quality settings shared by every project in this repository.
+# Ruff finds this file automatically when you run `ruff check` or `ruff format`
+# from anywhere inside the repository.
+line-length = 100
+
+[lint]
+# E/W: style errors and warnings (PEP 8)   F: likely bugs (Pyflakes)
+# N: naming conventions   B: common bug patterns (bugbear)
+select = ["E", "W", "F", "N", "B"]

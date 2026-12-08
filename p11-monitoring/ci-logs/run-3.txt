@@ -1,0 +1,59 @@
+2027-04-21T13:05:48.6490000Z ##[group]Runner Image Provisioner
+2027-04-21T13:05:48.8570000Z Hosted Compute Agent
+2027-04-21T13:05:49.6590000Z ##[endgroup]
+2027-04-21T13:05:50.3550000Z ##[group]Operating System
+2027-04-21T13:05:50.6360000Z Ubuntu
+2027-04-21T13:05:50.9850000Z 24.04.3
+2027-04-21T13:05:51.0790000Z LTS
+2027-04-21T13:05:51.4020000Z ##[endgroup]
+2027-04-21T13:05:51.7470000Z ##[group]Runner Image
+2027-04-21T13:05:51.7670000Z Image: ubuntu-24.04
+2027-04-21T13:05:52.1910000Z ##[endgroup]
+2027-04-21T13:05:52.9720000Z ##[group]GITHUB_TOKEN Permissions
+2027-04-21T13:05:53.0970000Z Contents: read
+2027-04-21T13:05:53.2390000Z Metadata: read
+2027-04-21T13:05:53.4960000Z ##[endgroup]
+2027-04-21T13:05:54.2240000Z ##[group]Run actions/checkout@v6
+2027-04-21T13:05:54.3320000Z with:
+2027-04-21T13:05:54.3480000Z   repository: student/SDEV2300
+2027-04-21T13:05:54.4140000Z ##[endgroup]
+2027-04-21T13:05:54.8950000Z Syncing repository: student/SDEV2300
+2027-04-21T13:05:55.7160000Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2027-04-21T13:05:56.2190000Z Switched to a new branch 'main'
+2027-04-21T13:05:56.4050000Z ##[group]Run docker build -t mustang-events:${GITHUB_SHA} .
+2027-04-21T13:05:57.1080000Z docker build -t mustang-events:${GITHUB_SHA} .
+2027-04-21T13:05:57.6850000Z shell: /usr/bin/bash -e {0}
+2027-04-21T13:05:57.8820000Z ##[endgroup]
+2027-04-21T13:05:58.3450000Z #0 building with "default" instance using docker driver
+2027-04-21T13:05:58.8710000Z #1 [internal] load build definition from Dockerfile
+2027-04-21T13:05:59.0710000Z #1 transferring dockerfile: 1.21kB done
+2027-04-21T13:05:59.8250000Z #1 DONE 0.0s
+2027-04-21T13:06:00.6170000Z #2 [internal] load metadata for docker.io/library/python:3.12-slim
+2027-04-21T13:06:00.7560000Z #2 DONE 0.6s
+2027-04-21T13:06:01.1900000Z #3 [internal] load .dockerignore
+2027-04-21T13:06:01.8540000Z #3 transferring context: 2B done
+2027-04-21T13:06:02.2510000Z #3 DONE 0.0s
+2027-04-21T13:06:02.3750000Z #4 [1/6] FROM docker.io/library/python:3.12-slim@sha256:4a8e0824201e50fc44ee8d208a2b3e44f33e00448907e524066fca5a96eb5567
+2027-04-21T13:06:02.7840000Z #4 DONE 2.9s
+2027-04-21T13:06:03.2190000Z #5 [internal] load build context
+2027-04-21T13:06:03.4410000Z #5 transferring context: 2.41MB 0.1s done
+2027-04-21T13:06:03.4460000Z #5 DONE 0.1s
+2027-04-21T13:06:03.7270000Z #6 [2/6] WORKDIR /app
+2027-04-21T13:06:04.6170000Z #6 DONE 0.1s
+2027-04-21T13:06:05.4440000Z #7 [3/6] COPY requirements.txt .
+2027-04-21T13:06:06.0550000Z #7 ERROR: failed to calculate checksum of ref 6b0f1c1a: "/requirements.txt": not found
+2027-04-21T13:06:06.3710000Z ------
+2027-04-21T13:06:06.3960000Z  > [3/6] COPY requirements.txt .:
+2027-04-21T13:06:06.6160000Z ------
+2027-04-21T13:06:06.8120000Z Dockerfile:9
+2027-04-21T13:06:07.2200000Z --------------------
+2027-04-21T13:06:08.0990000Z    7 |     WORKDIR /app
+2027-04-21T13:06:08.7200000Z    8 |
+2027-04-21T13:06:09.3820000Z    9 | >>> COPY requirements.txt .
+2027-04-21T13:06:09.9770000Z   10 |     RUN pip install --no-cache-dir -r requirements.txt
+2027-04-21T13:06:10.0840000Z --------------------
+2027-04-21T13:06:10.1320000Z ERROR: failed to build: failed to solve: failed to compute cache key: failed to calculate checksum of ref 6b0f1c1a: "/requirements.txt": not found
+2027-04-21T13:06:10.2860000Z ##[error]Process completed with exit code 1.
+2027-04-21T13:06:10.5090000Z 
+2027-04-21T13:06:10.9660000Z (Workflow file excerpt for this job: the job has no defaults: run: working-directory setting,
+2027-04-21T13:06:11.2350000Z  and the Dockerfile is in p11-monitoring/ at the top of the repository.)

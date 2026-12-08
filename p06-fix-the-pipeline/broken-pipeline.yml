@@ -1,0 +1,43 @@
+# A teammate wrote this workflow, but it has never worked.
+# Copy it to .github/workflows/p06-pipeline.yml, push it, and fix the problems one at a time.
+name: P06 Pipeline
+
+on:
+  push:
+    paths:
+      - "p06-fix-pipeline/**"
+      - ".github/workflows/p06-pipeline.yml"
+  pull_request:
+    paths:
+      - "p06-fix-pipeline/**"
+      - ".github/workflows/p06-pipeline.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Lint and test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p06-fix-pipeline
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v9
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: 3.10
+
+      - name: Install dependencies
+       run: python -m pip install -r requirement-dev.txt
+
+      - name: Lint with Ruff
+        run: |
+          ruff check .
+          ruff format --check .
+
+      - name: Run the tests
+        run: python -m pytest -v

@@ -1,0 +1,74 @@
+# Test Project 8, then run it with Docker Compose using a secret from the repository settings.
+#
+# Copy this file to .github/workflows/p08-config.yml at the top of your repository and
+# complete the TODOs in the compose job. README.md explains each one.
+name: P08 Config
+
+on:
+  push:
+    paths:
+      - "p08-config/**"
+      - ".github/workflows/p08-config.yml"
+  pull_request:
+    paths:
+      - "p08-config/**"
+      - ".github/workflows/p08-config.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Lint and test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p08-config
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: p08-config/requirements-dev.txt
+      - name: Install dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Lint with Ruff
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Run the tests
+        run: python -m pytest -v
+
+  compose:
+    name: Run with Docker Compose
+    needs: test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p08-config
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v6
+
+      # TODO 1: add a step named "Create the .env file from the repository secret and variable".
+      #   Give it env: SECRET_KEY from secrets.APP_SECRET_KEY and LOG_LEVEL from vars.APP_LOG_LEVEL
+      #   (default INFO). Stop with a clear error if SECRET_KEY is empty, then write APP_ENV,
+      #   PORT, LOG_LEVEL, and SECRET_KEY into .env. Never echo the secret itself.
+
+      # TODO 2: start the app with Docker Compose, building the image and waiting until healthy.
+
+      # TODO 3: request /health and check that "environment" is "production".
+
+      # TODO 4: add an event, restart the app with docker compose down and up (without --volumes),
+      #   and check that the event is still listed.
+
+      - name: Show the logs
+        if: always()
+        run: docker compose logs
+
+      - name: Shut down and delete the volume
+        if: always()
+        run: docker compose down --volumes

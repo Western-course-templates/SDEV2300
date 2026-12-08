@@ -1,0 +1,50 @@
+2027-04-19T15:02:11.4680000Z ##[group]Runner Image Provisioner
+2027-04-19T15:02:12.3590000Z Hosted Compute Agent
+2027-04-19T15:02:12.9370000Z ##[endgroup]
+2027-04-19T15:02:13.8190000Z ##[group]Operating System
+2027-04-19T15:02:14.6230000Z Ubuntu
+2027-04-19T15:02:15.1040000Z 24.04.3
+2027-04-19T15:02:15.5710000Z LTS
+2027-04-19T15:02:16.0960000Z ##[endgroup]
+2027-04-19T15:02:16.9760000Z ##[group]Runner Image
+2027-04-19T15:02:17.5820000Z Image: ubuntu-24.04
+2027-04-19T15:02:17.7810000Z ##[endgroup]
+2027-04-19T15:02:17.9750000Z ##[group]GITHUB_TOKEN Permissions
+2027-04-19T15:02:18.8030000Z Contents: read
+2027-04-19T15:02:19.3320000Z Metadata: read
+2027-04-19T15:02:19.8240000Z ##[endgroup]
+2027-04-19T15:02:20.4730000Z ##[group]Run actions/checkout@v6
+2027-04-19T15:02:21.1060000Z with:
+2027-04-19T15:02:21.9230000Z   repository: student/SDEV2300
+2027-04-19T15:02:22.1180000Z ##[endgroup]
+2027-04-19T15:02:22.2190000Z Syncing repository: student/SDEV2300
+2027-04-19T15:02:22.6810000Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2027-04-19T15:02:22.9960000Z Switched to a new branch 'main'
+2027-04-19T15:02:23.1460000Z ##[group]Run actions/setup-python@v6
+2027-04-19T15:02:23.2430000Z with:
+2027-04-19T15:02:23.7990000Z   python-version: 3.12
+2027-04-19T15:02:24.6330000Z   cache: pip
+2027-04-19T15:02:25.3480000Z ##[endgroup]
+2027-04-19T15:02:26.0020000Z Successfully set up CPython (3.12.11)
+2027-04-19T15:02:26.0490000Z ##[group]Run python -m pip install -r requirements-dev.txt
+2027-04-19T15:02:26.6630000Z python -m pip install -r requirements-dev.txt
+2027-04-19T15:02:27.0730000Z shell: /usr/bin/bash -e {0}
+2027-04-19T15:02:27.5410000Z ##[endgroup]
+2027-04-19T15:02:28.2150000Z Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+2027-04-19T15:02:28.9760000Z   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+2027-04-19T15:02:29.6110000Z Collecting gunicorn==27.0.1 (from -r requirements.txt (line 2))
+2027-04-19T15:02:30.2810000Z Collecting werkzeug==2.3.8 (from -r requirements.txt (line 3))
+2027-04-19T15:02:30.4470000Z   Downloading werkzeug-2.3.8-py3-none-any.whl.metadata (4.1 kB)
+2027-04-19T15:02:31.0900000Z INFO: pip is looking at multiple versions of flask to determine which version is compatible with other requirements. This could take a while.
+2027-04-19T15:02:31.1100000Z ERROR: Cannot install -r requirements.txt (line 1) and werkzeug==2.3.8 because these package versions have conflicting dependencies.
+2027-04-19T15:02:31.9660000Z 
+2027-04-19T15:02:32.5120000Z The conflict is caused by:
+2027-04-19T15:02:32.5810000Z     The user requested werkzeug==2.3.8
+2027-04-19T15:02:32.6460000Z     flask 3.1.3 depends on Werkzeug>=3.1.0
+2027-04-19T15:02:32.6870000Z 
+2027-04-19T15:02:32.8860000Z To fix this you could try to:
+2027-04-19T15:02:33.1380000Z 1. loosen the range of package versions you've specified
+2027-04-19T15:02:33.7570000Z 2. remove package versions to allow pip to attempt to solve the dependency conflict
+2027-04-19T15:02:33.7920000Z 
+2027-04-19T15:02:34.5930000Z ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
+2027-04-19T15:02:35.0730000Z ##[error]Process completed with exit code 1.

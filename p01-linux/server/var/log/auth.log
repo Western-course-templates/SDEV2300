@@ -1,0 +1,400 @@
+Jan 14 08:00:30 mustang-staging-01 sshd[1000]: Failed password for invalid user admin from 203.0.113.7 port 34846 ssh2
+Jan 14 08:01:06 mustang-staging-01 sshd[1001]: Failed password for invalid user oracle from 192.0.2.44 port 57385 ssh2
+Jan 14 08:02:15 mustang-staging-01 sshd[1002]: Failed password for invalid user ubuntu from 203.0.113.7 port 33049 ssh2
+Jan 14 08:03:30 mustang-staging-01 sshd[1003]: Failed password for invalid user oracle from 203.0.113.7 port 46921 ssh2
+Jan 14 08:04:59 mustang-staging-01 sshd[1004]: Failed password for invalid user admin from 198.51.100.23 port 39995 ssh2
+Jan 14 08:05:31 mustang-staging-01 CRON[2005]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:06:22 mustang-staging-01 sshd[1006]: Accepted publickey for bridger from 10.0.1.36 port 52887 ssh2
+Jan 14 08:07:50 mustang-staging-01 CRON[2007]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:08:22 mustang-staging-01 sshd[1008]: Failed password for invalid user oracle from 203.0.113.7 port 57192 ssh2
+Jan 14 08:09:44 mustang-staging-01 sshd[1009]: Failed password for invalid user test from 198.51.100.23 port 53935 ssh2
+Jan 14 08:10:45 mustang-staging-01 CRON[2010]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:11:44 mustang-staging-01 sshd[1011]: Failed password for invalid user root from 192.0.2.44 port 48025 ssh2
+Jan 14 08:12:01 mustang-staging-01 CRON[2012]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:13:09 mustang-staging-01 CRON[2013]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:14:59 mustang-staging-01 sshd[1014]: Failed password for invalid user oracle from 203.0.113.7 port 39090 ssh2
+Jan 14 08:15:24 mustang-staging-01 sshd[1015]: Failed password for invalid user ubuntu from 203.0.113.99 port 57751 ssh2
+Jan 14 08:16:06 mustang-staging-01 CRON[2016]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:17:48 mustang-staging-01 sshd[1017]: Accepted publickey for dakota from 10.0.1.49 port 38546 ssh2
+Jan 14 08:18:47 mustang-staging-01 sshd[1018]: Failed password for invalid user root from 198.51.100.23 port 56324 ssh2
+Jan 14 08:19:33 mustang-staging-01 sshd[1019]: Failed password for invalid user ubuntu from 203.0.113.99 port 39815 ssh2
+Jan 14 08:20:37 mustang-staging-01 sshd[1020]: Failed password for invalid user admin from 203.0.113.99 port 48541 ssh2
+Jan 14 08:21:52 mustang-staging-01 sshd[1021]: Failed password for invalid user admin from 203.0.113.7 port 42253 ssh2
+Jan 14 08:22:31 mustang-staging-01 CRON[2022]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:23:44 mustang-staging-01 sshd[1023]: Failed password for invalid user test from 203.0.113.7 port 30163 ssh2
+Jan 14 08:24:47 mustang-staging-01 sshd[1024]: Failed password for invalid user root from 203.0.113.7 port 55915 ssh2
+Jan 14 08:25:14 mustang-staging-01 sshd[1025]: Failed password for invalid user test from 198.51.100.5 port 49472 ssh2
+Jan 14 08:26:13 mustang-staging-01 CRON[2026]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:27:48 mustang-staging-01 CRON[2027]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:28:41 mustang-staging-01 CRON[2028]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:29:48 mustang-staging-01 CRON[2029]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:30:45 mustang-staging-01 sshd[1030]: Failed password for invalid user ubuntu from 203.0.113.7 port 49712 ssh2
+Jan 14 08:31:45 mustang-staging-01 sshd[1031]: Accepted publickey for dakota from 10.0.1.28 port 42435 ssh2
+Jan 14 08:32:12 mustang-staging-01 sshd[1032]: Failed password for invalid user admin from 198.51.100.23 port 43149 ssh2
+Jan 14 08:33:56 mustang-staging-01 CRON[2033]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:34:29 mustang-staging-01 sshd[1034]: Failed password for invalid user oracle from 203.0.113.99 port 40724 ssh2
+Jan 14 08:35:01 mustang-staging-01 sshd[1035]: Failed password for invalid user admin from 203.0.113.7 port 33402 ssh2
+Jan 14 08:36:54 mustang-staging-01 CRON[2036]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:37:57 mustang-staging-01 sshd[1037]: Failed password for invalid user oracle from 203.0.113.7 port 59562 ssh2
+Jan 14 08:38:48 mustang-staging-01 CRON[2038]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:39:07 mustang-staging-01 CRON[2039]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:40:24 mustang-staging-01 sshd[1040]: Failed password for invalid user oracle from 203.0.113.99 port 58009 ssh2
+Jan 14 08:41:47 mustang-staging-01 CRON[2041]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:42:15 mustang-staging-01 sshd[1042]: Failed password for invalid user oracle from 203.0.113.99 port 52899 ssh2
+Jan 14 08:43:57 mustang-staging-01 sshd[1043]: Accepted publickey for flint from 10.0.1.29 port 33595 ssh2
+Jan 14 08:44:53 mustang-staging-01 sshd[1044]: Accepted publickey for flint from 10.0.1.23 port 33615 ssh2
+Jan 14 08:45:45 mustang-staging-01 CRON[2045]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:46:53 mustang-staging-01 CRON[2046]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:47:52 mustang-staging-01 sshd[1047]: Failed password for invalid user oracle from 198.51.100.23 port 57863 ssh2
+Jan 14 08:48:22 mustang-staging-01 sshd[1048]: Accepted publickey for dakota from 10.0.1.31 port 57312 ssh2
+Jan 14 08:49:23 mustang-staging-01 CRON[2049]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:50:25 mustang-staging-01 sshd[1050]: Failed password for invalid user oracle from 203.0.113.7 port 41337 ssh2
+Jan 14 08:51:45 mustang-staging-01 sshd[1051]: Accepted publickey for ellis from 10.0.1.32 port 31891 ssh2
+Jan 14 08:52:53 mustang-staging-01 sshd[1052]: Failed password for invalid user root from 203.0.113.99 port 58875 ssh2
+Jan 14 08:53:56 mustang-staging-01 CRON[2053]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 08:54:37 mustang-staging-01 sshd[1054]: Failed password for invalid user oracle from 198.51.100.23 port 41109 ssh2
+Jan 14 08:55:19 mustang-staging-01 sshd[1055]: Failed password for invalid user admin from 192.0.2.44 port 48677 ssh2
+Jan 14 08:56:08 mustang-staging-01 sshd[1056]: Accepted publickey for ellis from 10.0.1.31 port 56444 ssh2
+Jan 14 08:57:45 mustang-staging-01 sshd[1057]: Failed password for invalid user ubuntu from 192.0.2.44 port 59630 ssh2
+Jan 14 08:58:18 mustang-staging-01 sshd[1058]: Failed password for invalid user test from 192.0.2.44 port 55900 ssh2
+Jan 14 08:59:39 mustang-staging-01 sshd[1059]: Failed password for invalid user test from 192.0.2.44 port 49841 ssh2
+Jan 14 09:00:39 mustang-staging-01 CRON[2060]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:01:10 mustang-staging-01 CRON[2061]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:02:53 mustang-staging-01 sshd[1062]: Failed password for invalid user ubuntu from 192.0.2.44 port 49075 ssh2
+Jan 14 09:03:14 mustang-staging-01 sshd[1063]: Accepted publickey for dakota from 10.0.1.35 port 44801 ssh2
+Jan 14 09:04:40 mustang-staging-01 CRON[2064]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:05:32 mustang-staging-01 sshd[1065]: Failed password for invalid user root from 198.51.100.23 port 39775 ssh2
+Jan 14 09:06:55 mustang-staging-01 sshd[1066]: Accepted publickey for ellis from 10.0.1.42 port 38646 ssh2
+Jan 14 09:07:37 mustang-staging-01 sshd[1067]: Failed password for invalid user root from 203.0.113.99 port 48918 ssh2
+Jan 14 09:08:33 mustang-staging-01 sshd[1068]: Accepted publickey for flint from 10.0.1.18 port 54081 ssh2
+Jan 14 09:09:06 mustang-staging-01 CRON[2069]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:10:01 mustang-staging-01 CRON[2070]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:11:58 mustang-staging-01 sshd[1071]: Accepted publickey for flint from 10.0.1.19 port 39059 ssh2
+Jan 14 09:12:55 mustang-staging-01 CRON[2072]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:13:26 mustang-staging-01 sshd[1073]: Failed password for invalid user ubuntu from 203.0.113.7 port 57978 ssh2
+Jan 14 09:14:29 mustang-staging-01 CRON[2074]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:15:43 mustang-staging-01 sshd[1075]: Failed password for invalid user oracle from 203.0.113.99 port 58215 ssh2
+Jan 14 09:16:12 mustang-staging-01 sshd[1076]: Failed password for invalid user admin from 203.0.113.99 port 46712 ssh2
+Jan 14 09:17:01 mustang-staging-01 sshd[1077]: Failed password for invalid user root from 203.0.113.7 port 45955 ssh2
+Jan 14 09:18:09 mustang-staging-01 sshd[1078]: Accepted publickey for bridger from 10.0.1.42 port 43109 ssh2
+Jan 14 09:19:46 mustang-staging-01 CRON[2079]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:20:10 mustang-staging-01 CRON[2080]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:21:35 mustang-staging-01 sshd[1081]: Failed password for invalid user oracle from 203.0.113.99 port 55759 ssh2
+Jan 14 09:22:33 mustang-staging-01 sshd[1082]: Failed password for invalid user ubuntu from 203.0.113.7 port 53829 ssh2
+Jan 14 09:23:20 mustang-staging-01 CRON[2083]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:24:58 mustang-staging-01 CRON[2084]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:25:34 mustang-staging-01 CRON[2085]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:26:11 mustang-staging-01 sshd[1086]: Accepted publickey for dakota from 10.0.1.31 port 57741 ssh2
+Jan 14 09:27:49 mustang-staging-01 sshd[1087]: Failed password for invalid user admin from 203.0.113.7 port 32699 ssh2
+Jan 14 09:28:09 mustang-staging-01 CRON[2088]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:29:05 mustang-staging-01 sshd[1089]: Failed password for invalid user root from 203.0.113.7 port 41511 ssh2
+Jan 14 09:30:00 mustang-staging-01 sshd[1090]: Accepted publickey for flint from 10.0.1.49 port 35070 ssh2
+Jan 14 09:31:28 mustang-staging-01 sshd[1091]: Accepted publickey for bridger from 10.0.1.45 port 55770 ssh2
+Jan 14 09:32:32 mustang-staging-01 sshd[1092]: Failed password for invalid user root from 203.0.113.7 port 32837 ssh2
+Jan 14 09:33:45 mustang-staging-01 CRON[2093]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:34:25 mustang-staging-01 sshd[1094]: Failed password for invalid user test from 198.51.100.23 port 47101 ssh2
+Jan 14 09:35:55 mustang-staging-01 CRON[2095]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:36:47 mustang-staging-01 sshd[1096]: Failed password for invalid user root from 203.0.113.7 port 40778 ssh2
+Jan 14 09:37:07 mustang-staging-01 CRON[2097]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:38:44 mustang-staging-01 sshd[1098]: Failed password for invalid user oracle from 203.0.113.7 port 54212 ssh2
+Jan 14 09:39:54 mustang-staging-01 sshd[1099]: Failed password for invalid user test from 192.0.2.44 port 41274 ssh2
+Jan 14 09:40:40 mustang-staging-01 sshd[1100]: Failed password for invalid user root from 203.0.113.99 port 32386 ssh2
+Jan 14 09:41:18 mustang-staging-01 sshd[1101]: Accepted publickey for dakota from 10.0.1.7 port 42512 ssh2
+Jan 14 09:42:22 mustang-staging-01 CRON[2102]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:43:06 mustang-staging-01 sshd[1103]: Failed password for invalid user test from 203.0.113.7 port 59332 ssh2
+Jan 14 09:44:46 mustang-staging-01 sshd[1104]: Failed password for invalid user oracle from 203.0.113.7 port 37579 ssh2
+Jan 14 09:45:52 mustang-staging-01 sshd[1105]: Accepted publickey for bridger from 10.0.1.39 port 40143 ssh2
+Jan 14 09:46:55 mustang-staging-01 sshd[1106]: Failed password for invalid user test from 203.0.113.7 port 31063 ssh2
+Jan 14 09:47:15 mustang-staging-01 sshd[1107]: Failed password for invalid user root from 198.51.100.23 port 36903 ssh2
+Jan 14 09:48:28 mustang-staging-01 sshd[1108]: Failed password for invalid user test from 203.0.113.99 port 32273 ssh2
+Jan 14 09:49:08 mustang-staging-01 sshd[1109]: Failed password for invalid user admin from 203.0.113.7 port 36026 ssh2
+Jan 14 09:50:21 mustang-staging-01 sshd[1110]: Failed password for invalid user admin from 203.0.113.99 port 48187 ssh2
+Jan 14 09:51:03 mustang-staging-01 sshd[1111]: Failed password for invalid user ubuntu from 203.0.113.99 port 53151 ssh2
+Jan 14 09:52:18 mustang-staging-01 CRON[2112]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:53:34 mustang-staging-01 sshd[1113]: Failed password for invalid user admin from 203.0.113.7 port 49514 ssh2
+Jan 14 09:54:36 mustang-staging-01 CRON[2114]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:55:26 mustang-staging-01 CRON[2115]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:56:35 mustang-staging-01 sshd[1116]: Failed password for invalid user oracle from 203.0.113.99 port 58719 ssh2
+Jan 14 09:57:44 mustang-staging-01 sshd[1117]: Failed password for invalid user ubuntu from 203.0.113.7 port 36013 ssh2
+Jan 14 09:58:18 mustang-staging-01 CRON[2118]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 09:59:29 mustang-staging-01 sshd[1119]: Failed password for invalid user ubuntu from 203.0.113.99 port 54352 ssh2
+Jan 14 10:00:00 mustang-staging-01 CRON[2120]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:01:48 mustang-staging-01 sshd[1121]: Failed password for invalid user oracle from 203.0.113.99 port 50333 ssh2
+Jan 14 10:02:06 mustang-staging-01 sshd[1122]: Accepted publickey for cheyenne from 10.0.1.36 port 52751 ssh2
+Jan 14 10:03:08 mustang-staging-01 sshd[1123]: Failed password for invalid user admin from 203.0.113.7 port 42306 ssh2
+Jan 14 10:04:05 mustang-staging-01 sshd[1124]: Accepted publickey for amaya from 10.0.1.44 port 59229 ssh2
+Jan 14 10:05:24 mustang-staging-01 CRON[2125]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:06:40 mustang-staging-01 CRON[2126]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:07:42 mustang-staging-01 CRON[2127]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:08:45 mustang-staging-01 sshd[1128]: Accepted publickey for bridger from 10.0.1.41 port 59683 ssh2
+Jan 14 10:09:02 mustang-staging-01 CRON[2129]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:10:29 mustang-staging-01 sshd[1130]: Failed password for invalid user root from 203.0.113.7 port 35285 ssh2
+Jan 14 10:11:03 mustang-staging-01 sshd[1131]: Failed password for invalid user test from 203.0.113.99 port 59535 ssh2
+Jan 14 10:12:06 mustang-staging-01 sshd[1132]: Accepted publickey for flint from 10.0.1.16 port 48072 ssh2
+Jan 14 10:13:06 mustang-staging-01 sshd[1133]: Failed password for invalid user test from 203.0.113.7 port 37684 ssh2
+Jan 14 10:14:27 mustang-staging-01 sshd[1134]: Accepted publickey for flint from 10.0.1.42 port 42538 ssh2
+Jan 14 10:15:32 mustang-staging-01 sshd[1135]: Accepted publickey for flint from 10.0.1.31 port 30579 ssh2
+Jan 14 10:16:06 mustang-staging-01 CRON[2136]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:17:46 mustang-staging-01 sshd[1137]: Accepted publickey for amaya from 10.0.1.26 port 59448 ssh2
+Jan 14 10:18:57 mustang-staging-01 CRON[2138]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:19:40 mustang-staging-01 sshd[1139]: Failed password for invalid user test from 203.0.113.7 port 34926 ssh2
+Jan 14 10:20:43 mustang-staging-01 sshd[1140]: Failed password for invalid user root from 192.0.2.44 port 32038 ssh2
+Jan 14 10:21:40 mustang-staging-01 sshd[1141]: Accepted publickey for flint from 10.0.1.34 port 42712 ssh2
+Jan 14 10:22:16 mustang-staging-01 CRON[2142]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:23:59 mustang-staging-01 sshd[1143]: Accepted publickey for ellis from 10.0.1.18 port 36951 ssh2
+Jan 14 10:24:34 mustang-staging-01 sshd[1144]: Accepted publickey for ellis from 10.0.1.6 port 36586 ssh2
+Jan 14 10:25:26 mustang-staging-01 sshd[1145]: Failed password for invalid user root from 192.0.2.44 port 35990 ssh2
+Jan 14 10:26:06 mustang-staging-01 CRON[2146]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:27:11 mustang-staging-01 sshd[1147]: Failed password for invalid user root from 203.0.113.7 port 57798 ssh2
+Jan 14 10:28:17 mustang-staging-01 CRON[2148]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:29:42 mustang-staging-01 sshd[1149]: Failed password for invalid user ubuntu from 203.0.113.7 port 59971 ssh2
+Jan 14 10:30:26 mustang-staging-01 CRON[2150]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:31:14 mustang-staging-01 CRON[2151]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:32:27 mustang-staging-01 sshd[1152]: Failed password for invalid user oracle from 203.0.113.99 port 43726 ssh2
+Jan 14 10:33:19 mustang-staging-01 CRON[2153]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:34:10 mustang-staging-01 sshd[1154]: Failed password for invalid user test from 203.0.113.99 port 49231 ssh2
+Jan 14 10:35:24 mustang-staging-01 sshd[1155]: Failed password for invalid user admin from 192.0.2.44 port 47300 ssh2
+Jan 14 10:36:23 mustang-staging-01 sshd[1156]: Failed password for invalid user test from 203.0.113.99 port 31389 ssh2
+Jan 14 10:37:41 mustang-staging-01 CRON[2157]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:38:26 mustang-staging-01 CRON[2158]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:39:47 mustang-staging-01 CRON[2159]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:40:16 mustang-staging-01 CRON[2160]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:41:41 mustang-staging-01 sshd[1161]: Accepted publickey for bridger from 10.0.1.6 port 54214 ssh2
+Jan 14 10:42:32 mustang-staging-01 CRON[2162]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:43:08 mustang-staging-01 sshd[1163]: Accepted publickey for ellis from 10.0.1.22 port 48640 ssh2
+Jan 14 10:44:53 mustang-staging-01 CRON[2164]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:45:49 mustang-staging-01 sshd[1165]: Failed password for invalid user admin from 203.0.113.99 port 56376 ssh2
+Jan 14 10:46:10 mustang-staging-01 CRON[2166]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:47:39 mustang-staging-01 sshd[1167]: Failed password for invalid user test from 198.51.100.5 port 51398 ssh2
+Jan 14 10:48:04 mustang-staging-01 CRON[2168]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:49:06 mustang-staging-01 sshd[1169]: Failed password for invalid user root from 203.0.113.7 port 45132 ssh2
+Jan 14 10:50:16 mustang-staging-01 CRON[2170]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:51:10 mustang-staging-01 sshd[1171]: Accepted publickey for flint from 10.0.1.22 port 41248 ssh2
+Jan 14 10:52:48 mustang-staging-01 sshd[1172]: Failed password for invalid user test from 203.0.113.99 port 31366 ssh2
+Jan 14 10:53:26 mustang-staging-01 CRON[2173]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:54:27 mustang-staging-01 CRON[2174]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:55:04 mustang-staging-01 sshd[1175]: Failed password for invalid user oracle from 192.0.2.44 port 47858 ssh2
+Jan 14 10:56:47 mustang-staging-01 sshd[1176]: Failed password for invalid user admin from 198.51.100.5 port 34412 ssh2
+Jan 14 10:57:30 mustang-staging-01 sshd[1177]: Accepted publickey for ellis from 10.0.1.28 port 52906 ssh2
+Jan 14 10:58:18 mustang-staging-01 CRON[2178]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 10:59:26 mustang-staging-01 sshd[1179]: Failed password for invalid user oracle from 192.0.2.44 port 37131 ssh2
+Jan 14 11:00:38 mustang-staging-01 sshd[1180]: Failed password for invalid user test from 198.51.100.23 port 48885 ssh2
+Jan 14 11:01:32 mustang-staging-01 sshd[1181]: Accepted publickey for flint from 10.0.1.5 port 45293 ssh2
+Jan 14 11:02:42 mustang-staging-01 CRON[2182]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:03:43 mustang-staging-01 sshd[1183]: Failed password for invalid user ubuntu from 203.0.113.7 port 48817 ssh2
+Jan 14 11:04:20 mustang-staging-01 sshd[1184]: Failed password for invalid user ubuntu from 203.0.113.99 port 39802 ssh2
+Jan 14 11:05:15 mustang-staging-01 sshd[1185]: Accepted publickey for dakota from 10.0.1.3 port 32717 ssh2
+Jan 14 11:06:45 mustang-staging-01 sshd[1186]: Failed password for invalid user ubuntu from 203.0.113.7 port 32313 ssh2
+Jan 14 11:07:44 mustang-staging-01 CRON[2187]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:08:36 mustang-staging-01 CRON[2188]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:09:50 mustang-staging-01 sshd[1189]: Accepted publickey for ellis from 10.0.1.27 port 51318 ssh2
+Jan 14 11:10:39 mustang-staging-01 sshd[1190]: Failed password for invalid user admin from 203.0.113.99 port 50979 ssh2
+Jan 14 11:11:41 mustang-staging-01 sshd[1191]: Accepted publickey for dakota from 10.0.1.40 port 46147 ssh2
+Jan 14 11:12:53 mustang-staging-01 sshd[1192]: Accepted publickey for dakota from 10.0.1.24 port 30800 ssh2
+Jan 14 11:13:35 mustang-staging-01 sshd[1193]: Failed password for invalid user root from 198.51.100.23 port 44952 ssh2
+Jan 14 11:14:55 mustang-staging-01 sshd[1194]: Failed password for invalid user root from 203.0.113.7 port 30789 ssh2
+Jan 14 11:15:51 mustang-staging-01 sshd[1195]: Failed password for invalid user admin from 203.0.113.7 port 55751 ssh2
+Jan 14 11:16:13 mustang-staging-01 sshd[1196]: Failed password for invalid user ubuntu from 203.0.113.7 port 57042 ssh2
+Jan 14 11:17:17 mustang-staging-01 sshd[1197]: Failed password for invalid user root from 203.0.113.99 port 51385 ssh2
+Jan 14 11:18:21 mustang-staging-01 sshd[1198]: Failed password for invalid user oracle from 203.0.113.99 port 45020 ssh2
+Jan 14 11:19:06 mustang-staging-01 CRON[2199]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:20:58 mustang-staging-01 CRON[2200]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:21:30 mustang-staging-01 CRON[2201]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:22:29 mustang-staging-01 sshd[1202]: Failed password for invalid user oracle from 203.0.113.7 port 38774 ssh2
+Jan 14 11:23:36 mustang-staging-01 CRON[2203]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:24:49 mustang-staging-01 CRON[2204]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:25:49 mustang-staging-01 sshd[1205]: Failed password for invalid user admin from 203.0.113.7 port 36776 ssh2
+Jan 14 11:26:24 mustang-staging-01 sshd[1206]: Accepted publickey for cheyenne from 10.0.1.7 port 45599 ssh2
+Jan 14 11:27:57 mustang-staging-01 sshd[1207]: Failed password for invalid user ubuntu from 198.51.100.23 port 47518 ssh2
+Jan 14 11:28:35 mustang-staging-01 sshd[1208]: Accepted publickey for amaya from 10.0.1.17 port 53095 ssh2
+Jan 14 11:29:16 mustang-staging-01 sshd[1209]: Accepted publickey for bridger from 10.0.1.19 port 32537 ssh2
+Jan 14 11:30:00 mustang-staging-01 CRON[2210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:31:16 mustang-staging-01 sshd[1211]: Accepted publickey for bridger from 10.0.1.30 port 49402 ssh2
+Jan 14 11:32:57 mustang-staging-01 CRON[2212]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:33:18 mustang-staging-01 sshd[1213]: Failed password for invalid user ubuntu from 198.51.100.23 port 30412 ssh2
+Jan 14 11:34:18 mustang-staging-01 CRON[2214]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:35:40 mustang-staging-01 CRON[2215]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:36:19 mustang-staging-01 sshd[1216]: Failed password for invalid user root from 203.0.113.7 port 49114 ssh2
+Jan 14 11:37:19 mustang-staging-01 CRON[2217]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:38:11 mustang-staging-01 CRON[2218]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:39:12 mustang-staging-01 sshd[1219]: Accepted publickey for cheyenne from 10.0.1.11 port 39265 ssh2
+Jan 14 11:40:42 mustang-staging-01 CRON[2220]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:41:17 mustang-staging-01 CRON[2221]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:42:35 mustang-staging-01 CRON[2222]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:43:40 mustang-staging-01 sshd[1223]: Accepted publickey for bridger from 10.0.1.24 port 46021 ssh2
+Jan 14 11:44:13 mustang-staging-01 CRON[2224]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:45:52 mustang-staging-01 CRON[2225]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:46:42 mustang-staging-01 CRON[2226]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:47:16 mustang-staging-01 sshd[1227]: Accepted publickey for ellis from 10.0.1.9 port 51442 ssh2
+Jan 14 11:48:08 mustang-staging-01 CRON[2228]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:49:45 mustang-staging-01 sshd[1229]: Failed password for invalid user oracle from 203.0.113.7 port 41103 ssh2
+Jan 14 11:50:03 mustang-staging-01 sshd[1230]: Accepted publickey for cheyenne from 10.0.1.29 port 45454 ssh2
+Jan 14 11:51:14 mustang-staging-01 CRON[2231]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:52:24 mustang-staging-01 sshd[1232]: Failed password for invalid user oracle from 203.0.113.7 port 58306 ssh2
+Jan 14 11:53:20 mustang-staging-01 CRON[2233]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:54:16 mustang-staging-01 sshd[1234]: Failed password for invalid user ubuntu from 203.0.113.7 port 59936 ssh2
+Jan 14 11:55:41 mustang-staging-01 sshd[1235]: Accepted publickey for dakota from 10.0.1.5 port 37569 ssh2
+Jan 14 11:56:54 mustang-staging-01 sshd[1236]: Failed password for invalid user root from 198.51.100.23 port 35634 ssh2
+Jan 14 11:57:16 mustang-staging-01 CRON[2237]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 11:58:11 mustang-staging-01 sshd[1238]: Accepted publickey for amaya from 10.0.1.48 port 44541 ssh2
+Jan 14 11:59:45 mustang-staging-01 CRON[2239]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:00:33 mustang-staging-01 sshd[1240]: Accepted publickey for ellis from 10.0.1.9 port 53462 ssh2
+Jan 14 12:01:03 mustang-staging-01 sshd[1241]: Failed password for invalid user root from 203.0.113.7 port 36433 ssh2
+Jan 14 12:02:19 mustang-staging-01 CRON[2242]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:03:16 mustang-staging-01 CRON[2243]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:04:28 mustang-staging-01 CRON[2244]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:05:55 mustang-staging-01 CRON[2245]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:06:22 mustang-staging-01 sshd[1246]: Failed password for invalid user ubuntu from 203.0.113.7 port 47803 ssh2
+Jan 14 12:07:26 mustang-staging-01 CRON[2247]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:08:14 mustang-staging-01 CRON[2248]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:09:30 mustang-staging-01 sshd[1249]: Failed password for invalid user root from 203.0.113.99 port 56172 ssh2
+Jan 14 12:10:51 mustang-staging-01 CRON[2250]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:11:08 mustang-staging-01 sshd[1251]: Accepted publickey for bridger from 10.0.1.25 port 38245 ssh2
+Jan 14 12:12:09 mustang-staging-01 sshd[1252]: Accepted publickey for dakota from 10.0.1.25 port 45550 ssh2
+Jan 14 12:13:18 mustang-staging-01 sshd[1253]: Accepted publickey for cheyenne from 10.0.1.23 port 40729 ssh2
+Jan 14 12:14:02 mustang-staging-01 CRON[2254]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:15:34 mustang-staging-01 sshd[1255]: Failed password for invalid user ubuntu from 203.0.113.99 port 49280 ssh2
+Jan 14 12:16:54 mustang-staging-01 sshd[1256]: Accepted publickey for bridger from 10.0.1.47 port 55183 ssh2
+Jan 14 12:17:24 mustang-staging-01 CRON[2257]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:18:09 mustang-staging-01 sshd[1258]: Failed password for invalid user ubuntu from 203.0.113.99 port 48082 ssh2
+Jan 14 12:19:24 mustang-staging-01 CRON[2259]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:20:15 mustang-staging-01 CRON[2260]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:21:40 mustang-staging-01 CRON[2261]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:22:13 mustang-staging-01 CRON[2262]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:23:39 mustang-staging-01 sshd[1263]: Failed password for invalid user ubuntu from 203.0.113.99 port 47790 ssh2
+Jan 14 12:24:47 mustang-staging-01 CRON[2264]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:25:04 mustang-staging-01 CRON[2265]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:26:10 mustang-staging-01 CRON[2266]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:27:32 mustang-staging-01 sshd[1267]: Failed password for invalid user root from 198.51.100.23 port 44496 ssh2
+Jan 14 12:28:05 mustang-staging-01 CRON[2268]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:29:37 mustang-staging-01 sshd[1269]: Failed password for invalid user test from 203.0.113.7 port 38629 ssh2
+Jan 14 12:30:01 mustang-staging-01 sshd[1270]: Failed password for invalid user root from 203.0.113.99 port 31367 ssh2
+Jan 14 12:31:00 mustang-staging-01 CRON[2271]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:32:13 mustang-staging-01 CRON[2272]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:33:43 mustang-staging-01 CRON[2273]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:34:01 mustang-staging-01 sshd[1274]: Failed password for invalid user ubuntu from 198.51.100.5 port 53512 ssh2
+Jan 14 12:35:59 mustang-staging-01 CRON[2275]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:36:39 mustang-staging-01 sshd[1276]: Failed password for invalid user test from 198.51.100.23 port 44460 ssh2
+Jan 14 12:37:58 mustang-staging-01 CRON[2277]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:38:27 mustang-staging-01 sshd[1278]: Accepted publickey for amaya from 10.0.1.47 port 45074 ssh2
+Jan 14 12:39:43 mustang-staging-01 sshd[1279]: Failed password for invalid user test from 192.0.2.44 port 44514 ssh2
+Jan 14 12:40:48 mustang-staging-01 sshd[1280]: Failed password for invalid user oracle from 198.51.100.23 port 30134 ssh2
+Jan 14 12:41:27 mustang-staging-01 sshd[1281]: Failed password for invalid user root from 203.0.113.7 port 44066 ssh2
+Jan 14 12:42:42 mustang-staging-01 sshd[1282]: Accepted publickey for amaya from 10.0.1.35 port 57101 ssh2
+Jan 14 12:43:06 mustang-staging-01 sshd[1283]: Failed password for invalid user admin from 203.0.113.99 port 59697 ssh2
+Jan 14 12:44:07 mustang-staging-01 sshd[1284]: Failed password for invalid user root from 203.0.113.7 port 40762 ssh2
+Jan 14 12:45:27 mustang-staging-01 sshd[1285]: Failed password for invalid user ubuntu from 192.0.2.44 port 36315 ssh2
+Jan 14 12:46:55 mustang-staging-01 CRON[2286]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:47:01 mustang-staging-01 sshd[1287]: Failed password for invalid user oracle from 203.0.113.7 port 55192 ssh2
+Jan 14 12:48:22 mustang-staging-01 sshd[1288]: Accepted publickey for flint from 10.0.1.38 port 31893 ssh2
+Jan 14 12:49:26 mustang-staging-01 sshd[1289]: Failed password for invalid user oracle from 198.51.100.5 port 56715 ssh2
+Jan 14 12:50:55 mustang-staging-01 CRON[2290]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:51:33 mustang-staging-01 sshd[1291]: Accepted publickey for cheyenne from 10.0.1.34 port 53851 ssh2
+Jan 14 12:52:14 mustang-staging-01 sshd[1292]: Failed password for invalid user oracle from 203.0.113.7 port 30936 ssh2
+Jan 14 12:53:26 mustang-staging-01 sshd[1293]: Accepted publickey for cheyenne from 10.0.1.16 port 40533 ssh2
+Jan 14 12:54:14 mustang-staging-01 CRON[2294]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:55:52 mustang-staging-01 CRON[2295]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:56:32 mustang-staging-01 CRON[2296]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:57:05 mustang-staging-01 sshd[1297]: Failed password for invalid user ubuntu from 203.0.113.99 port 39272 ssh2
+Jan 14 12:58:06 mustang-staging-01 CRON[2298]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 12:59:51 mustang-staging-01 sshd[1299]: Accepted publickey for ellis from 10.0.1.21 port 56788 ssh2
+Jan 14 13:00:38 mustang-staging-01 CRON[2300]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:01:33 mustang-staging-01 sshd[1301]: Failed password for invalid user test from 198.51.100.23 port 46130 ssh2
+Jan 14 13:02:51 mustang-staging-01 sshd[1302]: Failed password for invalid user admin from 203.0.113.7 port 44695 ssh2
+Jan 14 13:03:53 mustang-staging-01 sshd[1303]: Failed password for invalid user ubuntu from 203.0.113.99 port 53669 ssh2
+Jan 14 13:04:32 mustang-staging-01 CRON[2304]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:05:32 mustang-staging-01 CRON[2305]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:06:26 mustang-staging-01 sshd[1306]: Failed password for invalid user admin from 203.0.113.99 port 34965 ssh2
+Jan 14 13:07:20 mustang-staging-01 sshd[1307]: Accepted publickey for dakota from 10.0.1.46 port 31094 ssh2
+Jan 14 13:08:42 mustang-staging-01 sshd[1308]: Failed password for invalid user oracle from 203.0.113.7 port 52380 ssh2
+Jan 14 13:09:05 mustang-staging-01 CRON[2309]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:10:40 mustang-staging-01 sshd[1310]: Failed password for invalid user admin from 203.0.113.7 port 36285 ssh2
+Jan 14 13:11:44 mustang-staging-01 CRON[2311]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:12:47 mustang-staging-01 CRON[2312]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:13:01 mustang-staging-01 CRON[2313]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:14:14 mustang-staging-01 sshd[1314]: Failed password for invalid user oracle from 203.0.113.99 port 52429 ssh2
+Jan 14 13:15:43 mustang-staging-01 CRON[2315]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:16:44 mustang-staging-01 sshd[1316]: Failed password for invalid user root from 192.0.2.44 port 43593 ssh2
+Jan 14 13:17:02 mustang-staging-01 sshd[1317]: Failed password for invalid user root from 203.0.113.7 port 47160 ssh2
+Jan 14 13:18:54 mustang-staging-01 sshd[1318]: Failed password for invalid user admin from 203.0.113.99 port 49005 ssh2
+Jan 14 13:19:47 mustang-staging-01 sshd[1319]: Failed password for invalid user test from 203.0.113.7 port 31438 ssh2
+Jan 14 13:20:16 mustang-staging-01 sshd[1320]: Failed password for invalid user root from 203.0.113.7 port 57536 ssh2
+Jan 14 13:21:18 mustang-staging-01 CRON[2321]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:22:50 mustang-staging-01 CRON[2322]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:23:06 mustang-staging-01 CRON[2323]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:24:39 mustang-staging-01 sshd[1324]: Failed password for invalid user root from 198.51.100.23 port 56209 ssh2
+Jan 14 13:25:18 mustang-staging-01 sshd[1325]: Failed password for invalid user admin from 198.51.100.23 port 31318 ssh2
+Jan 14 13:26:19 mustang-staging-01 sshd[1326]: Failed password for invalid user ubuntu from 203.0.113.7 port 30694 ssh2
+Jan 14 13:27:52 mustang-staging-01 CRON[2327]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:28:02 mustang-staging-01 sshd[1328]: Failed password for invalid user oracle from 203.0.113.7 port 45480 ssh2
+Jan 14 13:29:52 mustang-staging-01 CRON[2329]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:30:58 mustang-staging-01 sshd[1330]: Failed password for invalid user oracle from 203.0.113.7 port 48714 ssh2
+Jan 14 13:31:22 mustang-staging-01 sshd[1331]: Failed password for invalid user admin from 203.0.113.99 port 33927 ssh2
+Jan 14 13:32:14 mustang-staging-01 sshd[1332]: Failed password for invalid user ubuntu from 203.0.113.7 port 30216 ssh2
+Jan 14 13:33:48 mustang-staging-01 CRON[2333]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:34:29 mustang-staging-01 sshd[1334]: Failed password for invalid user ubuntu from 198.51.100.23 port 37564 ssh2
+Jan 14 13:35:33 mustang-staging-01 CRON[2335]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:36:28 mustang-staging-01 CRON[2336]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:37:14 mustang-staging-01 CRON[2337]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:38:29 mustang-staging-01 sshd[1338]: Failed password for invalid user root from 203.0.113.7 port 50289 ssh2
+Jan 14 13:39:32 mustang-staging-01 sshd[1339]: Failed password for invalid user test from 203.0.113.7 port 46009 ssh2
+Jan 14 13:40:10 mustang-staging-01 sshd[1340]: Failed password for invalid user test from 203.0.113.99 port 39253 ssh2
+Jan 14 13:41:12 mustang-staging-01 CRON[2341]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:42:15 mustang-staging-01 CRON[2342]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:43:19 mustang-staging-01 sshd[1343]: Failed password for invalid user admin from 203.0.113.99 port 41361 ssh2
+Jan 14 13:44:17 mustang-staging-01 sshd[1344]: Failed password for invalid user ubuntu from 203.0.113.99 port 55308 ssh2
+Jan 14 13:45:21 mustang-staging-01 sshd[1345]: Failed password for invalid user admin from 203.0.113.7 port 30158 ssh2
+Jan 14 13:46:34 mustang-staging-01 CRON[2346]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:47:45 mustang-staging-01 sshd[1347]: Failed password for invalid user root from 192.0.2.44 port 41942 ssh2
+Jan 14 13:48:21 mustang-staging-01 sshd[1348]: Failed password for invalid user oracle from 203.0.113.7 port 30203 ssh2
+Jan 14 13:49:39 mustang-staging-01 CRON[2349]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:50:25 mustang-staging-01 sshd[1350]: Accepted publickey for amaya from 10.0.1.25 port 47301 ssh2
+Jan 14 13:51:06 mustang-staging-01 sshd[1351]: Failed password for invalid user admin from 198.51.100.23 port 31892 ssh2
+Jan 14 13:52:38 mustang-staging-01 CRON[2352]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:53:17 mustang-staging-01 CRON[2353]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:54:21 mustang-staging-01 sshd[1354]: Failed password for invalid user oracle from 203.0.113.99 port 47989 ssh2
+Jan 14 13:55:52 mustang-staging-01 CRON[2355]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:56:07 mustang-staging-01 sshd[1356]: Failed password for invalid user admin from 192.0.2.44 port 53021 ssh2
+Jan 14 13:57:27 mustang-staging-01 CRON[2357]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:58:18 mustang-staging-01 CRON[2358]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 13:59:33 mustang-staging-01 sshd[1359]: Accepted publickey for flint from 10.0.1.15 port 56928 ssh2
+Jan 14 14:00:20 mustang-staging-01 sshd[1360]: Failed password for invalid user root from 203.0.113.99 port 42449 ssh2
+Jan 14 14:01:19 mustang-staging-01 CRON[2361]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:02:40 mustang-staging-01 sshd[1362]: Accepted publickey for dakota from 10.0.1.46 port 41406 ssh2
+Jan 14 14:03:03 mustang-staging-01 sshd[1363]: Accepted publickey for cheyenne from 10.0.1.48 port 59979 ssh2
+Jan 14 14:04:06 mustang-staging-01 sshd[1364]: Failed password for invalid user ubuntu from 198.51.100.23 port 32611 ssh2
+Jan 14 14:05:26 mustang-staging-01 sshd[1365]: Accepted publickey for amaya from 10.0.1.31 port 54508 ssh2
+Jan 14 14:06:10 mustang-staging-01 sshd[1366]: Failed password for invalid user test from 203.0.113.99 port 52855 ssh2
+Jan 14 14:07:39 mustang-staging-01 CRON[2367]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:08:24 mustang-staging-01 CRON[2368]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:09:41 mustang-staging-01 sshd[1369]: Accepted publickey for cheyenne from 10.0.1.45 port 51294 ssh2
+Jan 14 14:10:19 mustang-staging-01 sshd[1370]: Failed password for invalid user root from 203.0.113.7 port 30144 ssh2
+Jan 14 14:11:20 mustang-staging-01 sshd[1371]: Accepted publickey for ellis from 10.0.1.23 port 57798 ssh2
+Jan 14 14:12:22 mustang-staging-01 CRON[2372]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:13:43 mustang-staging-01 sshd[1373]: Failed password for invalid user admin from 203.0.113.7 port 45355 ssh2
+Jan 14 14:14:43 mustang-staging-01 CRON[2374]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:15:18 mustang-staging-01 CRON[2375]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:16:18 mustang-staging-01 sshd[1376]: Failed password for invalid user ubuntu from 203.0.113.99 port 38806 ssh2
+Jan 14 14:17:06 mustang-staging-01 CRON[2377]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:18:43 mustang-staging-01 CRON[2378]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:19:45 mustang-staging-01 sshd[1379]: Failed password for invalid user ubuntu from 203.0.113.99 port 46520 ssh2
+Jan 14 14:20:44 mustang-staging-01 sshd[1380]: Failed password for invalid user root from 203.0.113.99 port 37607 ssh2
+Jan 14 14:21:13 mustang-staging-01 CRON[2381]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:22:05 mustang-staging-01 sshd[1382]: Failed password for invalid user oracle from 203.0.113.7 port 51400 ssh2
+Jan 14 14:23:34 mustang-staging-01 sshd[1383]: Failed password for invalid user ubuntu from 203.0.113.99 port 37736 ssh2
+Jan 14 14:24:10 mustang-staging-01 sshd[1384]: Failed password for invalid user test from 203.0.113.99 port 54165 ssh2
+Jan 14 14:25:58 mustang-staging-01 CRON[2385]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:26:48 mustang-staging-01 CRON[2386]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:27:09 mustang-staging-01 sshd[1387]: Failed password for invalid user admin from 198.51.100.23 port 39254 ssh2
+Jan 14 14:28:34 mustang-staging-01 CRON[2388]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:29:58 mustang-staging-01 sshd[1389]: Failed password for invalid user ubuntu from 203.0.113.7 port 56972 ssh2
+Jan 14 14:30:09 mustang-staging-01 sshd[1390]: Accepted publickey for bridger from 10.0.1.43 port 31809 ssh2
+Jan 14 14:31:14 mustang-staging-01 CRON[2391]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:32:22 mustang-staging-01 sshd[1392]: Accepted publickey for cheyenne from 10.0.1.43 port 57014 ssh2
+Jan 14 14:33:57 mustang-staging-01 CRON[2393]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:34:49 mustang-staging-01 CRON[2394]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:35:47 mustang-staging-01 CRON[2395]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jan 14 14:36:39 mustang-staging-01 sshd[1396]: Accepted publickey for amaya from 10.0.1.32 port 31444 ssh2
+Jan 14 14:37:14 mustang-staging-01 sshd[1397]: Failed password for invalid user oracle from 203.0.113.99 port 49072 ssh2
+Jan 14 14:38:41 mustang-staging-01 sshd[1398]: Failed password for invalid user ubuntu from 203.0.113.99 port 53186 ssh2
+Jan 14 14:39:07 mustang-staging-01 CRON[2399]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
